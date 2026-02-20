@@ -1,2 +1,3 @@
-# smart-web-app-ugzv
-A web application for modern development workflows
+# Smart Web App Ugzv
+
+A web application for modern development workflows.
